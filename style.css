@@ -1,0 +1,119 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #075E54;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* ⬅ empurra footer para baixo */
+  align-items: center;
+  min-height: 100vh;             /* ⬅ garante altura mínima da tela */
+  margin: 0;
+  color: #ECE5DD;
+}
+
+/* Principal */
+.principal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+  margin-top: 7rem; /* pequena distância do topo */
+}
+/* Perfil */
+.foto {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid #25D366;
+  object-fit: cover;
+}
+
+.nome {
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-top: 0.9rem;
+}
+
+.profissao {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+/* Botão Home */
+.btn-home {
+  margin-top: 9rem;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #25D366;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-home:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.btn-home svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* Barra de carregamento posicionada absoluta */
+.loading-container {
+  position: absolute;
+  top: 80px; /* distância abaixo do botão */
+  width: 70px; /* mesma largura do botão */
+  height: 6px;
+  background-color: rgba(255,255,255,0.2);
+  border-radius: 4px;
+  overflow: hidden;
+  display: none;
+}
+
+.loading-bar {
+  width: 0;
+  height: 100%;
+  background-color: #25D366;
+  border-radius: 4px;
+  transition: width 1.5s ease;
+}
+
+/* Footer */
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 1rem 0;
+  background-color: #064C47;
+  font-size: 0.9rem;
+  /* remove position absolute */
+}
+
+/* Classe para animação de entrada */
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.acao {
+  position: relative; /* container relativo para posicionar a barra */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+}
